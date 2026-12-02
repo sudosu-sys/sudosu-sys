@@ -81,10 +81,10 @@ sudosu-sys@github:~$ cat about.txt
 ## <img src="https://api.iconify.design/ph/broadcast-bold.svg?color=%23ff3d00" width="28" align="top" /> Connect
 <!-- Replace the # with your links -->
 <p align="left">
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-00a86b?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-ff6d00?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/nahom-habtamu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/i_am_nahom"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://www.nahomhabtamu.com"><img src="https://img.shields.io/badge/Portfolio-00a86b?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="mailto:sudo@nahomhabtamu.com"><img src="https://img.shields.io/badge/Email-ff6d00?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
