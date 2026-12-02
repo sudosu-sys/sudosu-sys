@@ -33,7 +33,7 @@ sudosu-sys@github:~$ cat about.txt
 
 <img src="https://api.iconify.design/ph/code-bold.svg?color=%2300c6ff" width="18" /> **Languages**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,c,go,php,bash&perline=9" />
+  <img src="https://skillicons.dev/icons?i=python,ts,bash&perline=9" />
 </p>
 
 <img src="https://api.iconify.design/ph/browser-bold.svg?color=%23ffb300" width="18" /> **Frontend**
@@ -43,7 +43,7 @@ sudosu-sys@github:~$ cat about.txt
 
 <img src="https://api.iconify.design/ph/database-bold.svg?color=%2300e676" width="18" /> **Backend & Databases**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,fastapi,postgres,mysql,mongodb,redis&perline=9" />
+  <img src="https://skillicons.dev/icons?i=nodejs,django,flask,fastapi,postgres,mysql,redis&perline=9" />
 </p>
 
 <img src="https://api.iconify.design/ph/wrench-bold.svg?color=%23ff3d00" width="18" /> **DevOps & Tools**
