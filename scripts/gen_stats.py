@@ -26,6 +26,7 @@ BG_TOP, BG_BOTTOM = "#0d1117", "#111827"
 BORDER, TILE_BG, TILE_BORDER = "#30363d", "#161b22", "#21262d"
 TEXT, MUTED = "#e6edf3", "#8b949e"
 ACCENTS = ["#00c6ff", "#0072ff", "#00e676", "#ffb300", "#ff3d00", "#a3e635", "#22d3ee", "#f59e0b"]
+STRIP = ["#020617", "#0b3d91", "#00c6ff"]                       # top edge of each card
 HEAT = ["#161b22", "#0b4f6c", "#0072ff", "#00c6ff", "#00e676"]   # empty -> busiest
 FALLBACK_LANG_COLORS = ["#3572A5", "#f1e05a", "#3178c6", "#e34c26", "#563d7c", "#00ADD8", "#b07219", "#89e051"]
 OTHER_COLOR = "#6e7681"
@@ -185,8 +186,8 @@ def streaks(days):
 
 
 def card(height, title, subtitle, body, right=""):
-    stops = "".join(f'<stop offset="{i / (len(ACCENTS[:5]) - 1):.2f}" stop-color="{c}"/>'
-                    for i, c in enumerate(ACCENTS[:5]))
+    stops = "".join(f'<stop offset="{i / (len(STRIP) - 1):.2f}" stop-color="{c}"/>'
+                    for i, c in enumerate(STRIP))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{height}" viewBox="0 0 {WIDTH} {height}">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{BG_TOP}"/><stop offset="1" stop-color="{BG_BOTTOM}"/></linearGradient>
