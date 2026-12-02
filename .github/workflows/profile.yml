@@ -5,43 +5,31 @@ on:
     - cron: "0 */12 * * *"   # refresh every 12 hours
   workflow_dispatch:          # run it manually from the Actions tab
   push:
-    branches: [main, master]
-    paths: [".github/workflows/profile.yml"]
+    branches: [main]
+    paths:
+      - ".github/workflows/profile.yml"
+      - "scripts/gen_stats.py"
 
 permissions:
   contents: write
 
 jobs:
-  metrics:
+  stats:
     runs-on: ubuntu-latest
     steps:
-      # General stats: commits, PRs, issues, stars, followers, repos
-      - uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.general.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: header, activity, community, repositories
-          config_timezone: Africa/Addis_Ababa
+      - uses: actions/checkout@v4
 
-      # Language percentages across all your repos (multi-colour bar)
-      - uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.languages.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
-          plugin_languages: yes
-          plugin_languages_details: percentage, bytes-size
-          plugin_languages_limit: 8
-          plugin_languages_threshold: 0%
+      - name: Generate stat cards
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: python3 scripts/gen_stats.py ${{ github.repository_owner }} assets
 
-      # Contribution calendar with current & best streak
-      - uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.calendar.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
+      - name: Commit updated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || (git commit -m "Update stat cards" && git push)
 
   snake:
     runs-on: ubuntu-latest
