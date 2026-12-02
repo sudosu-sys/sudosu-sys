@@ -1,6 +1,6 @@
 <!-- ==================== HEADER ==================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,25:0072ff,50:00e676,75:ffb300,100:ff3d00&height=220&section=header&text=sudosu-sys&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=root%20access%20to%20ideas&descAlignY=58&descSize=20&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0b3d91,100:00c6ff&height=220&section=header&text=sudosu-sys&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=root%20access%20to%20ideas&descAlignY=58&descSize=20&animation=fadeIn" />
 </p>
 
 <p align="center">
@@ -88,5 +88,5 @@ sudosu-sys@github:~$ cat about.txt
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff3d00,25:ffb300,50:00e676,75:0072ff,100:00c6ff&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:0b3d91,100:020617&height=120&section=footer" />
 </p>
