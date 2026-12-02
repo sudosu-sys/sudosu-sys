@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="194" viewBox="0 0 840 194">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#111827"/></linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0.00" stop-color="#00c6ff"/><stop offset="0.25" stop-color="#0072ff"/><stop offset="0.50" stop-color="#00e676"/><stop offset="0.75" stop-color="#ffb300"/><stop offset="1.00" stop-color="#ff3d00"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0.00" stop-color="#020617"/><stop offset="0.50" stop-color="#0b3d91"/><stop offset="1.00" stop-color="#00c6ff"/></linearGradient>
   <clipPath id="round"><rect width="840" height="194" rx="14"/></clipPath>
 </defs>
 <style>
