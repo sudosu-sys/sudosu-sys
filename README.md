@@ -1,66 +1,101 @@
-<h2 align="left">Hi! My name is Nahom Habtamu. I’m a Software Engineer (at least i think so). Always building, always learning—sometimes wondering why it worked.</h2>
+<!-- ═══════════════════════  HEADER  ═══════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:ff2e63&height=220&section=header&text=sudosu-sys&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=root%20access%20to%20ideas%20%E2%9A%A1&descAlignY=58&descSize=20&animation=fadeIn" />
+</p>
 
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="30" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="30" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="30" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bulma/bulma-plain.svg" height="30" alt="bulma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" height="30" alt="debian logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="30" alt="opencv logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/qt/qt-original.svg" height="30" alt="qt logo"  />
-</div>
-
-###
-
-<div align="left">
-  <a href="https://www.instagram.com/code_hal" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=FF2E63&center=true&vCenter=true&width=600&lines=%24+sudo+su+--build-cool-stuff;Full-Stack+Developer+%F0%9F%9A%80;I+turn+coffee+into+code+%E2%98%95;Always+shipping.+Always+learning." alt="Typing SVG" />
   </a>
-  <a href="mailto:sudo@nahomhabtamu.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/nahom-habtamu" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.t.me/code_hal" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="telegram logo"  />
-  </a>
-  <a href="https://wa.me/+251909379837" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="whatsapp logo"  />
-  </a>
-</div>
+</p>
 
-###
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sudosu-sys&label=Profile%20views&color=ff2e63&style=for-the-badge" />
+  <a href="https://github.com/sudosu-sys?tab=followers"><img src="https://img.shields.io/github/followers/sudosu-sys?label=Followers&style=for-the-badge&color=302b63&logo=github" /></a>
+  <a href="https://github.com/sudosu-sys?tab=repositories"><img src="https://img.shields.io/github/stars/sudosu-sys?label=Stars&style=for-the-badge&color=0f0c29&logo=github" /></a>
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sudosu-sys&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=radical&hide_border=false" height="150" alt="languages graph"  />
-  <img src="https://github-readme-stats.vercel.app/api?username=sudosu-sys&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-</div>
+---
 
-###
+## 👾 `whoami`
+
+```bash
+sudosu-sys@github:~$ cat about.txt
+```
+
+- 🔭 Currently building **something cool** <!-- ✏️ edit me -->
+- 🌱 Learning **new tech every week**
+- 🤝 Open to **collabs & open source**
+- ⚡ Fun fact: my username is a privilege escalation 😎
+
+---
+
+## 🛠️ Tech Stack
+<!-- ✏️ Trim or add icons: full list at https://skillicons.dev -->
+
+**Languages**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,c,go,php,bash&perline=9" />
+</p>
+
+**Frontend**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vue,figma&perline=9" />
+</p>
+
+**Backend & Databases**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,fastapi,postgres,mysql,mongodb,redis&perline=9" />
+</p>
+
+**DevOps & Tools**
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,githubactions,aws,nginx,vscode,postman&perline=9" />
+</p>
+
+---
+
+## 📊 Live GitHub Stats
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sudosu-sys&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudosu-sys&layout=compact&langs_count=8&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sudosu-sys&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sudosu-sys&theme=react-dark&hide_border=true&area=true&color=ff2e63&line=ff2e63&point=ffffff&bg_color=0d1117" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=sudosu-sys&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudosu-sys/sudosu-sys/output/github-snake-dark.svg" />
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/sudosu-sys/sudosu-sys/output/github-snake.svg" />
+  </picture>
+</p>
+
+---
+
+## 📫 Connect
+<!-- ✏️ Replace the # with your links -->
+<p align="left">
+  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Portfolio-ff2e63?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2e63,50:302b63,100:0f0c29&height=120&section=footer" />
+</p>
