@@ -17,7 +17,7 @@ import sys
 import urllib.request
 
 # ---------------------------------------------------------------- settings
-IGNORED_LANGUAGES = set()      # e.g. {"HTML", "Jupyter Notebook"}
+IGNORED_LANGUAGES = {"HTML", "CSS", "SCSS"}   # markup/styles would crowd out real languages
 MAX_LANGUAGES = 8              # anything beyond goes into "Other"
 
 FONT = "'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif"
@@ -165,26 +165,6 @@ def fmt(n):
     return f"{n:,}"
 
 
-def streaks(days):
-    today = dt.date.today()
-    counts = {dt.date.fromisoformat(k): v for k, v in days.items() if dt.date.fromisoformat(k) <= today}
-    cur, d = 0, today
-    if counts.get(d, 0) == 0:
-        d -= dt.timedelta(days=1)
-    while counts.get(d, 0) > 0:
-        cur += 1
-        d -= dt.timedelta(days=1)
-    best = run = 0
-    prev = None
-    for day in sorted(counts):
-        if counts[day] > 0:
-            run = run + 1 if prev and (day - prev).days == 1 and counts.get(prev, 0) > 0 else 1
-            best = max(best, run)
-        prev = day
-    busiest = max(counts.values(), default=0)
-    return cur, best, busiest
-
-
 def card(height, title, subtitle, body, right=""):
     stops = "".join(f'<stop offset="{i / (len(STRIP) - 1):.2f}" stop-color="{c}"/>'
                     for i, c in enumerate(STRIP))
@@ -217,15 +197,12 @@ def card(height, title, subtitle, body, right=""):
 
 # ---------------------------------------------------------------- cards
 def stats_card(s):
-    cur, best, _ = streaks(s["days"])
     tiles = [
         ("Contributions", fmt(s["contributions"])), ("Commits", fmt(s["commits"])),
-        ("Pull Requests", fmt(s["prs"])), ("Issues", fmt(s["issues"])),
-        ("Stars Earned", fmt(s["stars"])), ("Repositories", fmt(s["repos"])),
-        ("Current Streak", f"{cur} day{'s' if cur != 1 else ''}"),
-        ("Longest Streak", f"{best} day{'s' if best != 1 else ''}"),
+        ("Pull Requests", fmt(s["prs"])), ("Stars Earned", fmt(s["stars"])),
+        ("Repositories", fmt(s["repos"])), ("Followers", fmt(s["followers"])),
     ]
-    cols, gap, th = 4, 14, 74
+    cols, gap, th = 3, 14, 74
     tw = (WIDTH - 2 * PAD - (cols - 1) * gap) / cols
     body = []
     for i, (label, value) in enumerate(tiles):
@@ -285,62 +262,6 @@ def languages_card(s):
                 bar + "\n" + "\n".join(legend), "live, refreshed every 12h")
 
 
-def calendar_card(s):
-    cal = s["calendar"]
-    weeks = cal["weeks"]
-    counts = sorted(d["contributionCount"] for w in weeks for d in w["contributionDays"] if d["contributionCount"])
-    q = [counts[int(len(counts) * f)] for f in (.25, .5, .75)] if counts else [1, 2, 3]
-
-    def level(n):
-        if n == 0:
-            return 0
-        return 1 if n <= q[0] else 2 if n <= q[1] else 3 if n <= q[2] else 4
-
-    cell, gap = 11, 3
-    step = cell + gap
-    grid_w = len(weeks) * step - gap
-    left = WIDTH - PAD - grid_w
-    top = 104
-    rects, months, last_month = [], [], None
-    for wi, w in enumerate(weeks):
-        x = left + wi * step
-        for d in w["contributionDays"]:
-            date = dt.date.fromisoformat(d["date"])
-            wd = (date.weekday() + 1) % 7          # Sunday = 0, like GitHub
-            n = d["contributionCount"]
-            rects.append(f'<rect x="{x}" y="{top + wd * step}" width="{cell}" height="{cell}" rx="2.5" '
-                         f'fill="{HEAT[level(n)]}"><title>{n} contribution{"s" if n != 1 else ""} on {date:%b %d, %Y}</title></rect>')
-            if date.day <= 7 and wd == 0 and date.month != last_month and wi < len(weeks) - 2:
-                months.append(f'<text x="{x}" y="{top - 9}" class="mono">{date:%b}</text>')
-                last_month = date.month
-    days_lbl = "".join(f'<text x="{left - 8}" y="{top + r * step + 9}" class="mono" text-anchor="end">{t}</text>'
-                       for r, t in ((1, "Mon"), (3, "Wed"), (5, "Fri")))
-
-    cur, best, busiest = streaks(s["days"])
-    fy = top + 7 * step + 22
-    lx = WIDTH - PAD - (36 + 5 * step + 30)
-    legend = [f'<text x="{lx}" y="{fy}" class="mono">Less</text>']
-    for i, c in enumerate(HEAT):
-        legend.append(f'<rect x="{lx + 34 + i * step}" y="{fy - 10}" width="{cell}" height="{cell}" rx="2.5" fill="{c}" stroke="{TILE_BORDER if i == 0 else c}"/>')
-    legend.append(f'<text x="{lx + 34 + 5 * step + 4}" y="{fy}" class="mono">More</text>')
-
-    chips = []
-    cx = PAD
-    for label, value, color in (("Current streak", f"{cur}d", ACCENTS[2]),
-                                ("Longest streak", f"{best}d", ACCENTS[3]),
-                                ("Best day", f"{busiest}", ACCENTS[0])):
-        chips.append(f'<text x="{cx}" y="{fy}" font-size="12.5" fill="{MUTED}">{label} '
-                     f'<tspan font-weight="700" fill="{color}">{value}</tspan></text>')
-        cx += 150
-
-    h = fy + PAD - 4
-    body = (f'<g class="in">{"".join(months)}{days_lbl}{"".join(rects)}</g>'
-            + "".join(legend) + "".join(chips))
-    return card(h, "Contributions",
-                f"{cal['totalContributions']:,} in the last year, including private work",
-                body, f"{dt.date.today():%b %d, %Y}")
-
-
 # ---------------------------------------------------------------- main
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
@@ -354,8 +275,7 @@ def main():
             sys.exit("GH_TOKEN is empty: add a METRICS_TOKEN repository secret (Settings > Secrets and variables > Actions)")
         s = fetch(login, token)
     os.makedirs(out, exist_ok=True)
-    for name, svg in (("stats.svg", stats_card(s)), ("languages.svg", languages_card(s)),
-                      ("contributions.svg", calendar_card(s))):
+    for name, svg in (("stats.svg", stats_card(s)), ("languages.svg", languages_card(s))):
         with open(os.path.join(out, name), "w", encoding="utf-8") as f:
             f.write(svg)
         print("wrote", os.path.join(out, name))

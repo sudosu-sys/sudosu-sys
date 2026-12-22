@@ -1,92 +1,41 @@
-<!-- ==================== HEADER ==================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0b3d91,100:00c6ff&height=220&section=header&text=sudosu-sys&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=root%20access%20to%20ideas&descAlignY=58&descSize=20&animation=fadeIn" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00C6FF&center=true&vCenter=true&width=600&lines=%24+sudo+su+--build-cool-stuff;Full-Stack+Developer;I+turn+coffee+into+code;Always+shipping.+Always+learning." alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0b3d91,100:00c6ff&height=180&section=header&text=Nahom%20Habtamu&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer&descAlignY=58&descSize=20" alt="Nahom Habtamu, Full-Stack Developer" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sudosu-sys&label=Profile%20views&color=0072ff&style=for-the-badge" />
-  <a href="https://github.com/sudosu-sys?tab=followers"><img src="https://img.shields.io/github/followers/sudosu-sys?label=Followers&style=for-the-badge&color=00e676&logo=github&logoColor=white" /></a>
-  <a href="https://github.com/sudosu-sys?tab=repositories"><img src="https://img.shields.io/github/stars/sudosu-sys?label=Stars&style=for-the-badge&color=ffb300&logo=github&logoColor=white" /></a>
+  <a href="https://www.nahomhabtamu.com"><img src="https://img.shields.io/badge/Portfolio-00a86b?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nahom-habtamu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/i_am_nahom"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:sudo@nahomhabtamu.com"><img src="https://img.shields.io/badge/Email-ff6d00?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
----
+## About
 
-## <img src="https://api.iconify.design/ph/terminal-window-bold.svg?color=%2300c6ff" width="28" align="top" /> whoami
+I'm a full-stack developer building web applications end to end, from React and Next.js front ends to Python and Node.js APIs, deployed on Linux, Docker and AWS.
 
-```bash
-sudosu-sys@github:~$ cat about.txt
-```
+- Open to collaboration and open-source contributions
+- Best way to reach me: [sudo@nahomhabtamu.com](mailto:sudo@nahomhabtamu.com)
 
-<img src="https://api.iconify.design/ph/rocket-launch-bold.svg?color=%23ff3d00" width="18" /> &nbsp;Currently building **something cool** <!-- edit me --><br/>
-<img src="https://api.iconify.design/ph/book-open-bold.svg?color=%2300e676" width="18" /> &nbsp;Learning **new tech every week**<br/>
-<img src="https://api.iconify.design/ph/git-pull-request-bold.svg?color=%230072ff" width="18" /> &nbsp;Open to **collabs & open source**<br/>
-<img src="https://api.iconify.design/ph/lightning-bold.svg?color=%23ffb300" width="18" /> &nbsp;Fun fact: my username is a privilege escalation
+## Tech Stack
 
----
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=js,ts,python,bash" alt="JavaScript, TypeScript, Python, Bash" />
 
-## <img src="https://api.iconify.design/ph/stack-bold.svg?color=%2300e676" width="28" align="top" /> Tech Stack
-<!-- Trim or add icons: full list at https://skillicons.dev -->
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,html,css" alt="React, Next.js, Vue, Tailwind CSS, HTML, CSS" />
 
-<img src="https://api.iconify.design/ph/code-bold.svg?color=%2300c6ff" width="18" /> **Languages**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,ts,bash&perline=9" />
-</p>
+**Backend & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,django,fastapi,flask,postgres,mysql,redis" alt="Node.js, Django, FastAPI, Flask, PostgreSQL, MySQL, Redis" />
 
-<img src="https://api.iconify.design/ph/browser-bold.svg?color=%23ffb300" width="18" /> **Frontend**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vue,figma&perline=9" />
-</p>
+**DevOps & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=linux,docker,aws,nginx,githubactions,git" alt="Linux, Docker, AWS, Nginx, GitHub Actions, Git" />
 
-<img src="https://api.iconify.design/ph/database-bold.svg?color=%2300e676" width="18" /> **Backend & Databases**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,django,flask,fastapi,postgres,mysql,redis&perline=9" />
-</p>
+## GitHub Stats
 
-<img src="https://api.iconify.design/ph/wrench-bold.svg?color=%23ff3d00" width="18" /> **DevOps & Tools**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,githubactions,aws,nginx,vscode,postman&perline=9" />
-</p>
-
----
-
-## <img src="https://api.iconify.design/ph/chart-bar-bold.svg?color=%23ffb300" width="28" align="top" /> GitHub Stats
-<!-- Generated by scripts/gen_stats.py via .github/workflows/profile.yml, refreshed every 12 hours -->
+<!-- Generated by scripts/gen_stats.py via .github/workflows/profile.yml every 12 hours -->
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/sudosu-sys/sudosu-sys/main/assets/stats.svg" alt="GitHub stats" />
+  <img width="100%" src="https://raw.githubusercontent.com/sudosu-sys/sudosu-sys/main/assets/stats.svg" alt="GitHub stats: contributions, commits, pull requests, stars, repositories, followers" />
 </p>
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/sudosu-sys/sudosu-sys/main/assets/languages.svg" alt="Most used languages" />
-</p>
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/sudosu-sys/sudosu-sys/main/assets/contributions.svg" alt="Contribution calendar" />
-</p>
-
----
-
-## <img src="https://api.iconify.design/ph/git-branch-bold.svg?color=%230072ff" width="28" align="top" /> Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sudosu-sys/sudosu-sys/output/github-snake-dark.svg" />
-    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/sudosu-sys/sudosu-sys/output/github-snake.svg" />
-  </picture>
-</p>
-
----
-
-## <img src="https://api.iconify.design/ph/broadcast-bold.svg?color=%23ff3d00" width="28" align="top" /> Connect
-<!-- Replace the # with your links -->
-<p align="left">
-  <a href="https://www.linkedin.com/in/nahom-habtamu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/i_am_nahom"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="https://www.nahomhabtamu.com"><img src="https://img.shields.io/badge/Portfolio-00a86b?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="mailto:sudo@nahomhabtamu.com"><img src="https://img.shields.io/badge/Email-ff6d00?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:0b3d91,100:020617&height=120&section=footer" />
 </p>
